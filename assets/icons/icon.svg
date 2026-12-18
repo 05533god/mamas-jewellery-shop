@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Mama's Jewelry Shop">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F5D76E"/>
+      <stop offset="100%" stop-color="#B89122"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="#060A17"/>
+  <circle cx="256" cy="256" r="184" fill="rgba(212,175,55,0.12)" stroke="#D4AF37" stroke-width="14"/>
+  <polygon points="193,170 319,170 358,235 256,358 154,235" fill="url(#goldGrad)"/>
+  <g stroke="#060A17" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity="0.72" fill="none">
+    <line x1="154" y1="235" x2="358" y2="235"/>
+    <polyline points="193,170 223,235 256,358"/>
+    <polyline points="319,170 289,235 256,358"/>
+  </g>
+</svg>
